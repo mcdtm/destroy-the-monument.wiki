@@ -48,6 +48,7 @@
 * /globalChat
 
 ## Ability managment
+Commands that allow you to manage the special abilities of the professions.
 
 ### Renew
 Instantly renews the profession's special ability.
