@@ -1,3 +1,5 @@
+# Commands
+
 * /dtm
   * /dtm ability
     * /dtm ability renew
@@ -47,6 +49,8 @@
   * /dtm version
   * /dtm wand
 * /globalChat
+
+# Details
 
 ## Ability managment
 Commands that allow you to manage the special abilities of the professions.
