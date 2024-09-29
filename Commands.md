@@ -16,7 +16,7 @@
         * /dtm arena map revival list
         * /dtm arena map revival set
       * /dtm arena map set
-   * /dtm arena remove
+    * /dtm arena remove
   * /dtm coins
     * /dtm coins add
     * /dtm coins multiplier
@@ -36,6 +36,7 @@
   * /dtm join
   * /dtm kit
   * /dtm leave
+  * /dtm position
   * /dtm team
     * /dtm team add
     * /dtm team create
@@ -69,13 +70,97 @@ Requirements:
 * The player's profession must have a special ability.
 
 ## Arena management
+Commands that allow you to manage arenas.
 
 ### Add
 ### Create
 ### List
+### Remove
 
 ## Arena Map managment
+Commands that allow you to manage arena maps.
 
 ### List
 
 ### Set
+
+## Arena Map Monument managment
+Commands that allow you to manage the positions of monuments on arena maps.
+
+### Add
+### List
+### Remove
+
+## Arena Map Revivals Managment
+Commands that allow you to manage revival positions on arena maps.
+
+### Set
+### List
+
+## Coins managment
+
+### Add
+### Set
+### Show
+### Subtract
+### Top
+
+## Coins Multiplier managment
+
+### Set
+### Show
+
+## Game managment
+Commands that allow you to manage games.
+
+### Create
+### List
+### Remove
+### Start
+### Stop
+
+## Help
+
+## Join
+
+## Kit
+
+## Leave
+
+## Position
+A utility-type command that displays the player's current world coordinates and camera position.
+
+Aliases: pos, location, loc  
+Usage: /dtm position
+
+## Teams managment
+Commands that allow you to manage teams.
+
+### Add
+### Create
+### List
+### Remove
+
+### Teleport
+A utility-type command that allows a player to teleport to another world.
+
+Aliases: tp  
+Usage: /dtm teleport <WORLD_NAME>
+
+NOTE: If the world to which the player wants to be teleported is not loaded by the server, it will be automatically loaded and remain in that state.
+
+### Teleport Back
+A utility-type command that allows a player to return to the world they were on before teleporting to another world using the “teleport" command.
+
+Aliases: tpback, tpb  
+Usage: /dtm teleportBack
+
+### Version
+Displays the current version of the plugin.
+
+Aliases: ver, v  
+Usage: /dtm version
+
+### Wand
+
+### Global Chat
