@@ -141,7 +141,7 @@ Commands that allow you to manage teams.
 ### List
 ### Remove
 
-### Teleport
+## Teleport
 A utility-type command that allows a player to teleport to another world.
 
 Aliases: tp  
@@ -149,18 +149,18 @@ Usage: /dtm teleport <WORLD_NAME>
 
 NOTE: If the world to which the player wants to be teleported is not loaded by the server, it will be automatically loaded and remain in that state.
 
-### Teleport Back
+## Teleport Back
 A utility-type command that allows a player to return to the world they were on before teleporting to another world using the “teleport" command.
 
 Aliases: tpback, tpb  
 Usage: /dtm teleportBack
 
-### Version
+## Version
 Displays the current version of the plugin.
 
 Aliases: ver, v  
 Usage: /dtm version
 
-### Wand
+## Wand
 
-### Global Chat
+## Global Chat
