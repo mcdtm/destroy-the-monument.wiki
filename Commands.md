@@ -1,4 +1,12 @@
-# Commands
+# Introduction
+
+The plugin contains two main types of commands:
+1. Required for proper functioning
+2. Utility
+
+Utility commands can be replaced by other external plugins.
+
+## All commands
 
 * /dtm
   * /dtm ability
@@ -51,14 +59,16 @@
 * /globalChat
 
 # Details
+Below is a more detailed description of each command.
 
-## Ability managment
+## Abilities
 Commands that allow you to manage the special abilities of the professions.
 
 ### Renew
 Instantly renews the profession's special ability.
 
-Usage: /dtm ability renew
+Permission: `dtm.command.ability.renew`  
+Usage: `/dtm ability renew`
 
 Requirements:
 * The player must be assigned to a local game.
@@ -67,7 +77,8 @@ Requirements:
 ### Deplete
 Instantly cancels a profession's special ability or resets its cooldown progression.
 
-Usage: /dtm ability deplete
+Permission: `dtm.command.ability.deplete`  
+Usage: `/dtm ability deplete`
 
 Requirements:
 * The player must be assigned to a local game.
@@ -134,8 +145,9 @@ Commands that allow you to manage games.
 ## Position
 A utility-type command that displays the player's current world coordinates and camera position.
 
-Aliases: pos, location, loc  
-Usage: /dtm position
+Permission: `dtm.command.position`  
+Aliases: `pos`, `location`, `loc`  
+Usage: `/dtm position`
 
 ## Teams managment
 Commands that allow you to manage teams.
@@ -148,23 +160,39 @@ Commands that allow you to manage teams.
 ## Teleport
 A utility-type command that allows a player to teleport to another world.
 
-Aliases: tp  
-Usage: /dtm teleport <WORLD_NAME>
+Permission: `dtm.command.teleport`  
+Aliases: `tp`  
+Usage: `/dtm teleport <WORLD_NAME>`
 
 NOTE: If the world to which the player wants to be teleported is not loaded by the server, it will be automatically loaded and remain in that state.
 
 ## Teleport Back
 A utility-type command that allows a player to return to the world they were on before teleporting to another world using the “teleport" command.
 
-Aliases: tpback, tpb  
-Usage: /dtm teleportBack
+Permission: `dtm.command.teleportBack`  
+Aliases: `tpback`, `tpb`  
+Usage: `/dtm teleportBack`
 
 ## Version
 Displays the current version of the plugin.
 
-Aliases: ver, v  
-Usage: /dtm version
+Permission: `dtm.command.version`  
+Aliases: `ver`, `v`  
+Usage: `/dtm version`
 
 ## Wand
 
 ## Global Chat
+A command that allows a player to communicate between other players who are assigned to teams and players who are on a different team than the player.
+
+If a player wants to communicate with a player from the opposing team and does not use this command, the message he sends will be visible only to his teammates.
+
+In the case that the local game has a running state and a player who is not assigned to any local team sends a message, this message will be visible only to other players who are also not assigned to any local team in the local game to which the player is assigned.
+
+Permission: `dtm.command.globalChat`  
+Aliases: `global`, `g`  
+Usage: `/globalChat`
+
+Requirements:
+* The player must be assigned to a local game.
+* The local game must be in running state.
